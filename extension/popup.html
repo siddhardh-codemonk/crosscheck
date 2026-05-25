@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CrossCheck</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="icons/icon48.png" alt="logo">
+      <h1>CrossCheck</h1>
+    </div>
+
+    <div class="input-section">
+      <input type="text" id="urlInput" placeholder="Enter URL to check...">
+      <textarea id="textInput" placeholder="Paste suspicious text/email here..."></textarea>
+      <button id="checkBtn">Check Now</button>
+    </div>
+
+    <div id="result" class="result hidden">
+      <div id="scoreCircle" class="score-circle">
+        <span id="scoreValue">0</span>
+      </div>
+      <div id="verdict" class="verdict"></div>
+      <div id="reasons" class="reasons"></div>
+      <div id="explanation" class="explanation"></div>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      Analyzing...
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
